@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Advanced Task & Pomodoro App</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+
+        <h1>Advanced Task & Pomodoro</h1>
+
+        <p id="todayDate"></p>
+
+    </header>
+
+    <div class="task-form">
+
+        <input
+            type="text"
+            id="taskInput"
+            placeholder="Enter Task">
+
+
+        <button id="addTaskBtn">
+
+            Add Task
+
+        </button>
+
+    </div>
+
+
+    <ul id="taskList">
+
+    </ul>
+
+
+    <div class="summary">
+
+        <div>
+
+            Total
+
+            <h3 id="totalTasks">
+
+                0
+
+            </h3>
+
+        </div>
+
+        <div>
+
+            Completed
+
+            <h3 id="completedTasks">
+
+                0
+
+            </h3>
+
+        </div>
+
+        <div>
+
+            Pending
+
+            <h3 id="pendingTasks">
+
+                0
+
+            </h3>
+
+        </div>
+
+    </div>
+
+
+    <div class="timer">
+
+        <h2>
+
+            Pomodoro Timer
+
+        </h2>
+
+        <h1 id="time">
+
+            25:00
+
+        </h1>
+
+        <div class="timer-buttons">
+
+            <button id="startBtn">
+
+                Start
+
+            </button>
+
+            <button id="pauseBtn">
+
+                Pause
+
+            </button>
+
+            <button id="resetBtn">
+
+                Reset
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
